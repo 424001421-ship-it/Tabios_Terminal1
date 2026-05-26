@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - My Student Profile</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Contact </h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact </a>
+    </nav>
+    <main>
+        <div class="box">
+            <h2><center>Get in Touch</center></h2>
+            
+            <form action="#">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="username@example.com" required>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Write your message here..." required minlength="10"></textarea>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">I agree to be contacted</label>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+           
+        </div>
+    </main>
+    <footer>
+        <p>My Student Profile</p>
+    </footer>
+</body>
+</html>
